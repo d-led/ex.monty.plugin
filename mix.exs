@@ -1,7 +1,7 @@
 defmodule MontyPlugin.MixProject do
   use Mix.Project
 
-  @version "0.1.4"
+  @version "0.1.5"
   @source_url "https://github.com/d-led/ex.monty.plugin"
 
   def project do
@@ -59,7 +59,10 @@ defmodule MontyPlugin.MixProject do
   defp docs do
     [
       main: "readme",
-      source_ref: "main",
+      # The tag, not `main`: every "source" link on HexDocs names the tree the
+      # release was cut from, so a later commit cannot change what a reader of
+      # this version sees.
+      source_ref: "v#{@version}",
       extras: ["README.md", "CHANGELOG.md", "docs/development.md"],
       groups_for_modules: [
         "The contract": [MontyPlugin],

@@ -1,5 +1,38 @@
 # Changelog
 
+## 0.1.5
+
+The front page says what the contract is, and the citation answers with a DOI.
+
+### Changed
+
+- **`README.md` is the contract and nothing else.** It ran 128 lines for a
+  package with two public modules: a "What this is not" section, a bibtex block
+  that `CITATION.cff` already holds, and the same facts twice — once in the
+  module table and again in prose. It is 96 lines now: the two modules and the
+  call a provider answers, then install, the two variables, and the links. The
+  three things this package does not do — carry the call, supervise a provider,
+  choose one — are one sentence where the registry is described, which is where
+  a reader would wonder. Every fact that stayed is unchanged: `describe/0`'s five
+  fields, `conforms?/1` naming the wrong field, `lookup/3` for a named node,
+  `PLUGIN_SCOPE` and `PLUGIN_DISCOVERY`.
+- **`CITATION.cff` names the archived release.** It carries the concept DOI
+  (`10.5281/zenodo.24313790`) and the date the release was archived, so GitHub's
+  *Cite this repository* button answers with an identifier instead of only a
+  repository URL. The comment beside it says which DOI it is: the concept one,
+  which always resolves to the latest archived release.
+
+## 0.1.4
+
+Cite what this package is a contract to.
+
+### Added
+
+- **`CITATION.cff`**, and a section in the README pointing at it: the plugin
+  contract is Monty Studio's, so the paper that describes Monty is the one to
+  cite, and Zenodo mints a DOI for each GitHub release. Written into the notes
+  now, because 0.1.4 shipped it with no entry of its own.
+
 ## 0.1.3
 
 The front page is for plugin authors, the rules are for whoever changes it.
