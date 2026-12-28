@@ -44,7 +44,7 @@ call free.
 ## Install
 
 ```elixir
-{:ex_monty_plugin, "~> 0.1.5"}
+{:ex_monty_plugin, "~> 0.1.6"}
 ```
 
 Elixir only. The dependency is the whole setup: `MontyPlugin.Application` starts

@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.6
+
+Dependencies brought up to date: `ex_doc` 0.40.5 and the CI actions at their
+current majors. No API change.
+
 ## 0.1.5
 
 The front page says what the contract is, and the citation answers with a DOI.
